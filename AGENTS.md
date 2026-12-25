@@ -2,6 +2,9 @@
 
 先读[编写宪法](docs/constitution.md)和[需求](docs/foundation-brief.md)。按[全书主张](book/claims.md)和[三级目录](book/outline.md)定位拟改章目，对照[前言](book/preface.md)把握文字的语气与密度。
 
+当前以[第三阶段两册](editions/2026-12-25/stage-3/README.md)为基线。第四阶段逐节组织论据。可从[第一章正文](book/chapters/01.md)和[第一章工作本](workbench/01.md)对读，按[工作本总目](workbench/README.md)定位其余各章。
+
+- 每章动笔前明确读者要作什么判断。写完回看基金会的三个问题，核对本章主张、知识取舍和证据边界，精修后再进入下一章。
 - 以本仓库三篇九章为准。按[选材表](docs/methods.md)回查五篇十六章底稿，保留能支撑本章判断的成熟论述。不要把原书的章次、排版和知识点数量直接移入本版。
 - 修改先落在 Markdown。要能说清哪项需求、哪个判断受到了影响。若改动影响其他章目，同时复核前言、主张、目录和首页链接。目录编号须能逐级对应。
 - [顶层设计](docs/design.md)和 editions/ 下的文件供回查。新版本单独归档，不把设计中的备选案例当作已核实的事实。案例和数据依[取材规则](docs/methods.md#sources)追溯原件。

@@ -1,16 +1,18 @@
 # 开源通识读本
 
-**基金会版　·　后续编写基线　·　2026 年 12 月 25 日**
+**基金会版　·　第三阶段编写基线　·　2026 年 12 月 25 日**
 
-[**阅读完整专家评审稿（PDF，49 页）**](editions/2026-12-25/开源通识读本_基金会版_战略框架与全书纲目_完整专家评审稿.pdf)　｜　[前言](book/preface.md)　[战略框架](book/claims.md)　[知识导引](book/guide.md)　[三级目录](book/outline.md)　[结论](book/conclusion.md)
+[**正文试写 · 专家评审稿（PDF，49 页）**](editions/2026-12-25/stage-3/开源通识读本_基金会版_正文试写_专家评审稿.pdf)　｜　[**知识设计与逐章审读 · 编写组工作本（PDF，37 页）**](editions/2026-12-25/stage-3/开源通识读本_基金会版_知识设计与逐章审读_编写组工作本.pdf)
+
+[前言](book/preface.md)　[战略框架](book/claims.md)　[知识导引](book/guide.md)　[三级目录](book/outline.md)　[结论](book/conclusion.md)　[工作本总目](workbench/README.md)　[基线说明](editions/2026-12-25/stage-3/README.md)
 
 > **以开放合作赢得创新主动权。** 大力发展开源，是我国增强自主创新能力、夯实产业基础、提升国际竞争力的一项战略选择。开源改变了谁能参与创新，也改变了谁有能力决定下一步往哪里走。
 
-这本读本面向党政领导干部、央国企及行业龙头企业决策者。当前以这份专家评审稿为编写基线，待收到专家意见后再组织素材和撰写正文。
+这本读本面向党政领导干部、央国企及行业龙头企业决策者。第三阶段已完成三篇九章、二十七节、五十四目的正文试写与逐章审读。两册共同作为下一阶段选取政策、事实、数据和案例的编写基线。
 
 ## 三篇九章
 
-| 核心问题 | 分章纲目 | 结论 |
+| 核心问题 | 分章正文 | 结论 |
 | --- | --- | --- |
 | [国家为什么要大力发展开源？](book/outline.md#part-1) | [国家创新体系](book/chapters/01.md)　[产业基础能力](book/chapters/02.md)　[国际规则](book/chapters/03.md) | [第 47 页](book/conclusion.md#part-1) |
 | [企业为什么要持续投入开源？](book/outline.md#part-2) | [经营主动权](book/chapters/04.md)　[商业价值](book/chapters/05.md)　[组织能力](book/chapters/06.md) | [第 48 页](book/conclusion.md#part-2) |
@@ -28,10 +30,13 @@
 
 [编写宪法](docs/constitution.md)　[基金会需求](docs/foundation-brief.md)　[初期顶层设计](docs/design.md)　[方法与底稿](docs/methods.md)
 
-本次归档保留评审时的 PDF 原件。后续修订可按章节编号在 Markdown 中逐项对照。以下文件供回查方案形成过程。
+**以战略主张统领知识体系，以知识体系支撑战略判断，以学理揭示内在机制，以思想引导决策和行动。**
+
+每章动笔前先明确读者面临的选择，写完后对照基金会的三个问题审读、精修，再进入下一章。可从 [1.1 正文](book/chapters/01.md#sec-1-1)与[同节知识设计](workbench/01.md#sec-1-1)对读。
 
 | 早期稿件 | 归档文件 |
 | --- | --- |
+| 战略框架与全书纲目（49 页） | [PDF](editions/2026-12-25/开源通识读本_基金会版_战略框架与全书纲目_完整专家评审稿.pdf)　[当时的仓库版本](https://github.com/will-ww/COSP-Foundation/tree/c06c7f3206860dd0f4a849db37f4f9ae2d40e87d) |
 | 前言与三级目录（6 页） | [PDF](editions/2026-12-25/开源通识读本_前言与三级目录_评审稿.pdf)　[Word](editions/2026-12-25/开源通识读本_前言与三级目录_评审稿.docx) |
 | 顶层设计（8 页） | [PDF](editions/2026-12-25/开源通识读本_顶层设计_基金会讨论稿.pdf)　[Word](editions/2026-12-25/开源通识读本_顶层设计_基金会讨论稿.docx) |
 
